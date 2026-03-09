@@ -8,4 +8,7 @@ Let's go 2026
 $$\nabla^2 \phi = f$$
 
 - 방법: Finite Difference Method (FDM)
-- 알고리즘: Jacobi Iteration
+- 알고리즘
+    - Jacobi Iteration
+    - Gauss-Seidel
+    - SOR (Successive Over-Relaxation)
